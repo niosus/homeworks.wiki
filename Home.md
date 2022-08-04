@@ -1,7 +1,7 @@
 ```
 Author: niosus
-Branch: fix-the-test
-Commit: 45c9733df4cd2e0219e627f0adf64b8cf98d064b
+Branch: hello-world-homework
+Commit: bafa48c13e1fe9c2bd1e1b764c9e534edcb5c4d7
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -15,8 +15,7 @@ Commit: 45c9733df4cd2e0219e627f0adf64b8cf98d064b
 
 **`stderr`**
 ```apiblueprint
-commands.sh: 1: ls: not found
-
+No value. Cannot convert  to 'string'.
 ```
 
 **`stdout`**
