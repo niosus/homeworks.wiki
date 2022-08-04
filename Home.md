@@ -8,7 +8,8 @@ Commit: 32960bffab0ea1159eefd549fda07f525b8e4388
 |---|---|---|:---:|
 | Example homework | Example task | Ls output test | ✅ |
 |  | Copy of the example (fill me) | Ls output test | ❌ |
-| Hello World! | Print correct string | Build succeeded | ❌ |
+| Hello World! | Print correct string | Build succeeded | ✅ |
+|  |  | Print "Hello World!" | ❌ |
 
 # Encountered errors
 
@@ -30,23 +31,18 @@ commands.sh: 1: ls: not found
 </details>
 
 
-<details><summary><b>Hello World! | Print correct string | Build succeeded</b></summary>
+<details><summary><b>Hello World! | Print correct string | Print "Hello World!"</b></summary>
 
 **`stderr`**
 ```apiblueprint
-CMake Warning:
-  Ignoring extra path from command line:
-
-   ".."
-
-
-CMake Error: The source directory "/tmp/homework_checker/task_1_3d29d6985212670b33b5822223d20e7b" does not appear to contain CMakeLists.txt.
-Specify --help for usage, or press the help button on the CMake GUI.
-
+Given input: ''
+Your output 'Hi'
+Expected output: 'Hello World!'
 ```
 
 **`stdout`**
 ```
+Hi
 
 ```
 
