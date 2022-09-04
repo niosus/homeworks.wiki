@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: name-annotator
-Commit: 7b3771088aacf9334b9a5ca158ea052307dac32d
+Commit: ac7959a2357918d8130c84b87b6ce8416edc3ef2
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -13,7 +13,6 @@ Commit: 7b3771088aacf9334b9a5ca158ea052307dac32d
 | Homework 2 | Fortune teller | Build succeeded | ✅ |
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ❌ |
-|  |  | Style errors | ❌ |
 
 # Encountered errors
 
@@ -71,27 +70,6 @@ Please enter another adjective:
 
 Here is your description:
 I, the clever coding beast that finds errors quicker than the compiler
-
-```
-
---------
-
-</details>
-
-
-<details><summary><b>Homework 2 | Fortune teller | Style errors</b></summary>
-
-**`stderr`**
-```apiblueprint
-./fortune_teller.cpp:18:  At least two spaces is best between code and comments  [whitespace/comments] [2]
-
-```
-
-**`stdout`**
-```
-Done processing ./fortune_teller.cpp
-Category 'whitespace/comments' errors found: 1
-Total errors found: 1
 
 ```
 
