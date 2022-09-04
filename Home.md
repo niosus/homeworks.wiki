@@ -1,7 +1,7 @@
 ```
 Author: niosus
-Branch: hello-world-homework
-Commit: bdca7ec3e0db22fffb6d2a2cea18430839b1ef94
+Branch: name-annotator
+Commit: dfe399b6872b0bac12647d30b67c304573557cf1
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
