@@ -48,7 +48,7 @@ Please enter an adjective:
 Please enter another adjective:
 
 Here is your description:
-You, the clever STL guru that eats UB for breakfast'
+I, the clever coding beast that finds errors quicker than the compiler'
 Expected output: 'Welcome to the fortune teller program!
 Please enter your name:
 Please enter the time of year when you were born:
@@ -70,7 +70,7 @@ Please enter an adjective:
 Please enter another adjective:
 
 Here is your description:
-You, the clever STL guru that eats UB for breakfast
+I, the clever coding beast that finds errors quicker than the compiler
 
 ```
 
