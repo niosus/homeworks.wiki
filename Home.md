@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: name-annotator
-Commit: dfe399b6872b0bac12647d30b67c304573557cf1
+Commit: ee44fc521b30925404cd404921a37722f49fc4e7
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -10,6 +10,7 @@ Commit: dfe399b6872b0bac12647d30b67c304573557cf1
 |  | Copy of the example (fill me) | Ls output test | ❌ |
 | Hello World! | Print correct string | Build succeeded | ✅ |
 |  |  | Print "Hello World!" | ✅ |
+| Name annotator | Print correct string | Build succeeded | ❌ |
 
 # Encountered errors
 
@@ -18,6 +19,25 @@ Commit: dfe399b6872b0bac12647d30b67c304573557cf1
 **`stderr`**
 ```apiblueprint
 commands.sh: 1: ls: not found
+
+```
+
+**`stdout`**
+```
+
+```
+
+--------
+
+</details>
+
+
+<details><summary><b>Name annotator | Print correct string | Build succeeded</b></summary>
+
+**`stderr`**
+```apiblueprint
+clang: error: no such file or directory: 'hello.cpp'
+clang: error: no input files
 
 ```
 
