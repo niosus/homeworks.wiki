@@ -1,17 +1,18 @@
 ```
 Author: niosus
 Branch: name-annotator
-Commit: ee44fc521b30925404cd404921a37722f49fc4e7
+Commit: 7b3771088aacf9334b9a5ca158ea052307dac32d
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
 |---|---|---|:---:|
 | Example homework | Example task | Ls output test | ✅ |
 |  | Copy of the example (fill me) | Ls output test | ❌ |
-| Hello World! | Print correct string | Build succeeded | ✅ |
-|  |  | Print "Hello World!" | ✅ |
-| Name annotator | Print correct string | Build succeeded | ✅ |
-|  |  | Print "Hello World!" | ✅ |
+| Homework 1 | Print hello world | Build succeeded | ✅ |
+|  |  | Output is correct | ✅ |
+| Homework 2 | Fortune teller | Build succeeded | ✅ |
+|  |  | Fortune telling checks out for you in spring | ✅ |
+|  |  | Fortune telling checks out for me in autumn | ❌ |
 |  |  | Style errors | ❌ |
 
 # Encountered errors
@@ -34,21 +35,63 @@ commands.sh: 1: ls: not found
 </details>
 
 
-<details><summary><b>Name annotator | Print correct string | Style errors</b></summary>
+<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for me in autumn</b></summary>
 
 **`stderr`**
 ```apiblueprint
-./name_annotator.cpp:18:  At least two spaces is best between code and comments  [whitespace/comments] [2]
-./name_annotator.cpp:49:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Given input: ''
+Your output 'Welcome to the fortune teller program!
+Please enter your name:
+Please enter the time of year when you were born:
+(pick from 'spring', 'summer', 'autumn', 'winter')
+Please enter an adjective:
+Please enter another adjective:
+
+Here is your description:
+You, the clever STL guru that eats UB for breakfast'
+Expected output: 'Welcome to the fortune teller program!
+Please enter your name:
+Please enter the time of year when you were born:
+(pick from 'spring', 'summer', 'autumn', 'winter')
+Please enter an adjective:
+Please enter another adjective:
+
+Here is your description:
+I, the fearless coding beast that finds errors quicker than the compiler'
+```
+
+**`stdout`**
+```
+Welcome to the fortune teller program!
+Please enter your name:
+Please enter the time of year when you were born:
+(pick from 'spring', 'summer', 'autumn', 'winter')
+Please enter an adjective:
+Please enter another adjective:
+
+Here is your description:
+You, the clever STL guru that eats UB for breakfast
+
+```
+
+--------
+
+</details>
+
+
+<details><summary><b>Homework 2 | Fortune teller | Style errors</b></summary>
+
+**`stderr`**
+```apiblueprint
+./fortune_teller.cpp:18:  At least two spaces is best between code and comments  [whitespace/comments] [2]
 
 ```
 
 **`stdout`**
 ```
-Done processing ./name_annotator.cpp
+Done processing ./fortune_teller.cpp
 Category 'whitespace/comments' errors found: 1
-Category 'whitespace/ending_newline' errors found: 1
-Total errors found: 2
+Total errors found: 1
 
 ```
 
