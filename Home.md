@@ -14,7 +14,8 @@ Commit: 242ec8299a872ff22a8fc179e0187f7f4ba5ba37
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ✅ |
 | Homework 3 | Guessing game | Build succeeded | ✅ |
-|  |  | Guess the number in one go | ❌ |
+|  |  | Guess 1 out of 1 numbers | ✅ |
+|  |  | Wrong answers should timeout | ❌ |
 
 # Encountered errors
 
@@ -36,38 +37,16 @@ commands.sh: 1: ls: not found
 </details>
 
 
-<details><summary><b>Homework 3 | Guessing game | Guess the number in one go</b></summary>
+<details><summary><b>Homework 3 | Guessing game | Wrong answers should timeout</b></summary>
 
 **`stderr`**
 ```apiblueprint
-Given input: ''
-Your output 'Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
-Do you want to provide a random seed? [y/n]
-I've generated a number. Try to guess it!
-Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!'
-Expected output: 'Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
-Do you want to provide a random seed? [y/n]
-Please provide a seed:
-I've generated a number. Try to guess it!
-Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!'
+Timeout: command 'echo 1 1 n 0 | ./guessing_game' ran longer than 5.0 seconds
 ```
 
 **`stdout`**
 ```
-Welcome to the GUESSING GAME!
-I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
-Do you want to provide a random seed? [y/n]
-I've generated a number. Try to guess it!
-Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!
-
+None
 ```
 
 --------
