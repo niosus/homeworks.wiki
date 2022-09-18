@@ -15,7 +15,7 @@ Commit: 242ec8299a872ff22a8fc179e0187f7f4ba5ba37
 |  |  | Fortune telling checks out for me in autumn | ✅ |
 | Homework 3 | Guessing game | Build succeeded | ✅ |
 |  |  | Guess 1 out of 1 numbers | ✅ |
-|  |  | Wrong answers should timeout | ❌ |
+|  |  | Guess from many numbers | ❌ |
 
 # Encountered errors
 
@@ -37,11 +37,11 @@ commands.sh: 1: ls: not found
 </details>
 
 
-<details><summary><b>Homework 3 | Guessing game | Wrong answers should timeout</b></summary>
+<details><summary><b>Homework 3 | Guessing game | Guess from many numbers</b></summary>
 
 **`stderr`**
 ```apiblueprint
-Timeout: command 'echo 1 1 n 0 | ./guessing_game' ran longer than 5.0 seconds
+Timeout: command 'echo 1 5 y 1 5 2 | ./guessing_game' ran longer than 5.0 seconds
 ```
 
 **`stdout`**
