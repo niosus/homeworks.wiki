@@ -14,8 +14,8 @@ Commit: 6643841f332f5c47ad999e3cd9cabd25540dea1d
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ✅ |
 | Homework 3 | Guessing game | Build succeeded | ✅ |
-|  |  | Guess 1 out of 1 numbers | ❌ |
-|  |  | Guess from many numbers | ❌ |
+|  |  | Guess 1 out of 1 numbers | ✅ |
+|  |  | Guess after some searching | ❌ |
 
 # Encountered errors
 
@@ -37,33 +37,39 @@ commands.sh: 1: ls: not found
 </details>
 
 
-<details><summary><b>Homework 3 | Guessing game | Guess 1 out of 1 numbers</b></summary>
+<details><summary><b>Homework 3 | Guessing game | Guess after some searching</b></summary>
 
 **`stderr`**
 ```apiblueprint
-Timeout: command 'echo 1 1 n 1 | ./guessing_game' ran longer than 5.0 seconds
+Given input: ''
+Your output 'Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number: 
+Please provide the largest number: 
+I've generated a number. Try to guess it!
+Please provide the next guess: Your number is too small. Try again!
+Please provide the next guess: Your number is too big. Try again!
+Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!'
+Expected output: 'Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number: 
+Please provide the largest number: 
+I've generated a number. Try to guess it!
+Please provide the next guess: Your number is too big. Try again!
+Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!'
 ```
 
 **`stdout`**
 ```
-None
-```
+Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number: 
+Please provide the largest number: 
+I've generated a number. Try to guess it!
+Please provide the next guess: Your number is too small. Try again!
+Please provide the next guess: Your number is too big. Try again!
+Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
 
---------
-
-</details>
-
-
-<details><summary><b>Homework 3 | Guessing game | Guess from many numbers</b></summary>
-
-**`stderr`**
-```apiblueprint
-Timeout: command 'echo 1 5 y 1 5 2 4 3 | ./guessing_game' ran longer than 5.0 seconds
-```
-
-**`stdout`**
-```
-None
 ```
 
 --------
