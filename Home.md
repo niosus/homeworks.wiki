@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: guessing-game
-Commit: 242ec8299a872ff22a8fc179e0187f7f4ba5ba37
+Commit: cc9f7ca943c0bd67d873c69e2073ae50b3fb16b7
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -41,12 +41,43 @@ commands.sh: 1: ls: not found
 
 **`stderr`**
 ```apiblueprint
-Timeout: command 'echo 1 5 y 1 5 2 | ./guessing_game' ran longer than 5.0 seconds
+Given input: ''
+Your output 'Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number: 
+Please provide the largest number: 
+Do you want to provide a random seed? [y/n]
+Please provide a seed:
+I've generated a number. Try to guess it!
+Please provide the next guess: Your number is too big. Try again!
+Please provide the next guess: Your number is too small. Try again!
+Please provide the next guess: Your number is too big. Try again!
+Please provide the next guess: You've done it! You guessed the number 3 in 4 guesses!'
+Expected output: 'Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number: 
+Please provide the largest number: 
+Do you want to provide a random seed? [y/n]
+Please provide a seed:
+I've generated a number. Try to guess it!
+Please provide the next guess: Your number is too big. Try again!
+Please provide the next guess: You've done it! You guessed the number 2 in 2 guesses!'
 ```
 
 **`stdout`**
 ```
-None
+Welcome to the GUESSING GAME!
+I will generate a number and you will guess it!
+Please provide the smallest number: 
+Please provide the largest number: 
+Do you want to provide a random seed? [y/n]
+Please provide a seed:
+I've generated a number. Try to guess it!
+Please provide the next guess: Your number is too big. Try again!
+Please provide the next guess: Your number is too small. Try again!
+Please provide the next guess: Your number is too big. Try again!
+Please provide the next guess: You've done it! You guessed the number 3 in 4 guesses!
+
 ```
 
 --------
