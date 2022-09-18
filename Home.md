@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: guessing-game
-Commit: cc9f7ca943c0bd67d873c69e2073ae50b3fb16b7
+Commit: f0a8b6442cb568db65535e5563180c5c012f7941
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
