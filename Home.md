@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: no-strings-attached
-Commit: a08e89845ce1cb629d197f9a76aa5c59caafd14c
+Commit: 560e47a7bc63e0667ae4201e1dd8a279692ebc6c
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
