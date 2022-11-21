@@ -1,7 +1,7 @@
 ```
 Author: niosus
-Branch: guessing-game
-Commit: 5b08db88a6d4bf8770f0ae405c9799d8126b419d
+Branch: no-strings-attached
+Commit: 99cd687e1704c6f7b07a5505251cf15dc4aab55f
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -21,16 +21,15 @@ Commit: 5b08db88a6d4bf8770f0ae405c9799d8126b419d
 
 <details><summary><b>Example homework | Copy of the example (fill me) | Ls output test</b></summary>
 
+
+**`Status code`** 127
+
 **`stderr`**
-```apiblueprint
+```css
 commands.sh: 1: ls: not found
 
 ```
 
-**`stdout`**
-```
-
-```
 
 --------
 
