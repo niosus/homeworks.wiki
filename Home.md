@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: no-strings-attached
-Commit: 535cfeab940f71a7504000bcfeb5ba1a264081e2
+Commit: 76c458937ad7334ea8448f2537c23f98bed4ac06
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -16,9 +16,7 @@ Commit: 535cfeab940f71a7504000bcfeb5ba1a264081e2
 | Homework 3 | Guessing game | Build succeeded | ✅ |
 |  |  | Guess 1 out of 1 numbers | ✅ |
 |  |  | Guess after some searching | ✅ |
-| Homework 4 | Strings processing library | Build succeeded | ✅ |
-|  |  | Build and run user tests | ✅ |
-|  |  | Build and run control tests | ✅ |
+| Homework 4 | Strings processing library | Build succeeded | ❌ |
 
 # Encountered errors
 
@@ -30,6 +28,61 @@ Commit: 535cfeab940f71a7504000bcfeb5ba1a264081e2
 **`stderr`**
 ```css
 commands.sh: 1: ls: not found
+
+```
+
+
+--------
+
+</details>
+
+
+<details><summary><b>Homework 4 | Strings processing library | Build succeeded</b></summary>
+
+
+**`Status code`** 1
+
+**`stderr`**
+```css
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+CMake Warning at cmake/UpdateSubmodules.cmake:18 (message):
+  Cannot update submodules.  Git command failed with 128
+Call Stack (most recent call first):
+  CMakeLists.txt:11 (include)
+
+
+CMake Error at CMakeLists.txt:24 (add_subdirectory):
+  add_subdirectory given source "validation_tests" which is not an existing
+  directory.
+
+
+
+```
+
+**`stdout`**
+```
+-- The CXX compiler identification is GNU 11.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- CMAKE_BUILD_TYPE: Release
+-- Updating git submodules:
+
+-- The C compiler identification is GNU 11.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found Python: /opt/hostedtoolcache/Python/3.8.15/x64/bin/python3.8 (found version "3.8.15") found components: Interpreter 
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring incomplete, errors occurred!
+See also "/tmp/homework_checker/no_strings_attached_592dab5307321edc200a221db799e9f1/build/CMakeFiles/CMakeOutput.log".
 
 ```
 
