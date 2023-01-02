@@ -1,22 +1,21 @@
 ```
 Author: niosus
 Branch: no-strings-attached
-Commit: 76c458937ad7334ea8448f2537c23f98bed4ac06
+Commit: fe5a80b4d365f08ce4821fd4d610822bfb2d84a5
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
 |---|---|---|:---:|
 | Example homework | Example task | Ls output test | ✅ |
 |  | Copy of the example (fill me) | Ls output test | ❌ |
-| Homework 1 | Print hello world | Build succeeded | ✅ |
-|  |  | Output is correct | ✅ |
-| Homework 2 | Fortune teller | Build succeeded | ✅ |
+| Homework 1 | Print hello world | Build binary | ❌ |
+| Homework 2 | Fortune teller | Build binary | ✅ |
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ✅ |
-| Homework 3 | Guessing game | Build succeeded | ✅ |
+| Homework 3 | Guessing game | Build binary | ✅ |
 |  |  | Guess 1 out of 1 numbers | ✅ |
 |  |  | Guess after some searching | ✅ |
-| Homework 4 | Strings processing library | Build succeeded | ❌ |
+| Homework 4 | Strings processing library | Configure CMake | ❌ |
 
 # Encountered errors
 
@@ -27,7 +26,7 @@ Commit: 76c458937ad7334ea8448f2537c23f98bed4ac06
 
 **`stderr`**
 ```css
-commands.sh: 1: ls: not found
+commands.sh: line 1: $'ls\r': command not found
 
 ```
 
@@ -37,7 +36,36 @@ commands.sh: 1: ls: not found
 </details>
 
 
-<details><summary><b>Homework 4 | Strings processing library | Build succeeded</b></summary>
+<details><summary><b>Homework 1 | Print hello world | Build binary</b></summary>
+
+
+**`Status code`** 13
+
+**`Input`**
+```
+c++ -std=c++17 hello.cpp -o hello
+```
+
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -1 +1 @@
+
+-
++Hello World!
+
+```
+
+
+--------
+
+</details>
+
+
+<details><summary><b>Homework 4 | Strings processing library | Configure CMake</b></summary>
 
 
 **`Status code`** 1
