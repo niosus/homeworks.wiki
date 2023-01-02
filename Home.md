@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: no-strings-attached
-Commit: fe5a80b4d365f08ce4821fd4d610822bfb2d84a5
+Commit: c7e12b4249c3e770e2be6976191f3d9e0430bfd8
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -15,7 +15,11 @@ Commit: fe5a80b4d365f08ce4821fd4d610822bfb2d84a5
 | Homework 3 | Guessing game | Build binary | ✅ |
 |  |  | Guess 1 out of 1 numbers | ✅ |
 |  |  | Guess after some searching | ✅ |
-| Homework 4 | Strings processing library | Configure CMake | ❌ |
+| Homework 4 | Strings processing library | Configure CMake | ✅ |
+|  |  | Build code | ✅ |
+|  |  | Run your tests | ✅ |
+|  |  | Inject and build validation tests | ✅ |
+|  |  | Run your and validation tests | ❌ |
 
 # Encountered errors
 
@@ -65,52 +69,61 @@ c++ -std=c++17 hello.cpp -o hello
 </details>
 
 
-<details><summary><b>Homework 4 | Strings processing library | Configure CMake</b></summary>
+<details><summary><b>Homework 4 | Strings processing library | Run your and validation tests</b></summary>
 
 
-**`Status code`** 1
+**`Status code`** 8
 
 **`stderr`**
 ```css
-fatal: not a git repository (or any of the parent directories): .git
-fatal: not a git repository (or any of the parent directories): .git
-CMake Warning at cmake/UpdateSubmodules.cmake:18 (message):
-  Cannot update submodules.  Git command failed with 128
-Call Stack (most recent call first):
-  CMakeLists.txt:11 (include)
-
-
-CMake Error at CMakeLists.txt:24 (add_subdirectory):
-  add_subdirectory given source "validation_tests" which is not an existing
-  directory.
-
-
+Unable to find executable: validation_tests_NOT_BUILT
+Errors while running CTest
 
 ```
 
 **`stdout`**
 ```
--- The CXX compiler identification is GNU 11.3.0
--- Detecting CXX compiler ABI info
--- Detecting CXX compiler ABI info - done
--- Check for working CXX compiler: /usr/bin/c++ - skipped
--- Detecting CXX compile features
--- Detecting CXX compile features - done
--- CMAKE_BUILD_TYPE: Release
--- Updating git submodules:
+Internal ctest changing into directory: /tmp/homework_checker/no_strings_attached_592dab5307321edc200a221db799e9f1/build
+Test project /tmp/homework_checker/no_strings_attached_592dab5307321edc200a221db799e9f1/build
+    Start 1: SplitTest.SplitDelimeterNotFound
+1/8 Test #1: SplitTest.SplitDelimeterNotFound ...   Passed    0.00 sec
+    Start 2: SplitTest.SplitTwoWordsOnString
+2/8 Test #2: SplitTest.SplitTwoWordsOnString ....   Passed    0.00 sec
+    Start 3: SplitTest.SplitMoreWords
+3/8 Test #3: SplitTest.SplitMoreWords ...........   Passed    0.00 sec
+    Start 4: SplitTest.RepeatedString
+4/8 Test #4: SplitTest.RepeatedString ...........   Passed    0.00 sec
+    Start 5: TrimValidationTest.TrimEmpty
+5/8 Test #5: TrimValidationTest.TrimEmpty .......   Passed    0.00 sec
+    Start 6: TrimValidationTest.TrimTrivial
+6/8 Test #6: TrimValidationTest.TrimTrivial .....   Passed    0.00 sec
+    Start 7: TrimValidationTest.TrimCorrect
+7/8 Test #7: TrimValidationTest.TrimCorrect .....   Passed    0.00 sec
+    Start 8: validation_tests_NOT_BUILT
+Could not find executable validation_tests_NOT_BUILT
+Looked in the following places:
+validation_tests_NOT_BUILT
+validation_tests_NOT_BUILT
+Release/validation_tests_NOT_BUILT
+Release/validation_tests_NOT_BUILT
+Debug/validation_tests_NOT_BUILT
+Debug/validation_tests_NOT_BUILT
+MinSizeRel/validation_tests_NOT_BUILT
+MinSizeRel/validation_tests_NOT_BUILT
+RelWithDebInfo/validation_tests_NOT_BUILT
+RelWithDebInfo/validation_tests_NOT_BUILT
+Deployment/validation_tests_NOT_BUILT
+Deployment/validation_tests_NOT_BUILT
+Development/validation_tests_NOT_BUILT
+Development/validation_tests_NOT_BUILT
+8/8 Test #8: validation_tests_NOT_BUILT .........***Not Run   0.00 sec
 
--- The C compiler identification is GNU 11.3.0
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: /usr/bin/cc - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Found Python: /opt/hostedtoolcache/Python/3.8.15/x64/bin/python3.8 (found version "3.8.15") found components: Interpreter 
--- Performing Test CMAKE_HAVE_LIBC_PTHREAD
--- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
--- Found Threads: TRUE  
--- Configuring incomplete, errors occurred!
-See also "/tmp/homework_checker/no_strings_attached_592dab5307321edc200a221db799e9f1/build/CMakeFiles/CMakeOutput.log".
+88% tests passed, 1 tests failed out of 8
+
+Total Test time (real) =   0.02 sec
+
+The following tests FAILED:
+	  8 - validation_tests_NOT_BUILT (Not Run)
 
 ```
 
