@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: no-strings-attached
-Commit: fca3eac70fed13bc14b5b6b72499b25c950a846d
+Commit: f9932c722a5a9ceb72b80a887b5d5ca19b86ec05
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -16,7 +16,11 @@ Commit: fca3eac70fed13bc14b5b6b72499b25c950a846d
 | Homework 3 | Guessing game | Build binary | ✅ |
 |  |  | Guess 1 out of 1 numbers | ✅ |
 |  |  | Guess after some searching | ✅ |
-| Homework 4 | Strings processing library | Configure CMake | ❌ |
+| Homework 4 | Strings processing library | Configure CMake | ✅ |
+|  |  | Build code | ✅ |
+|  |  | Run your tests | ✅ |
+|  |  | Inject and build validation tests | ✅ |
+|  |  | Run your and validation tests | ✅ |
 
 # Encountered errors
 
@@ -28,51 +32,6 @@ Commit: fca3eac70fed13bc14b5b6b72499b25c950a846d
 **`stderr`**
 ```css
 commands.sh: line 1: $'ls\r': command not found
-
-```
-
-
---------
-
-</details>
-
-
-<details><summary><b>Homework 4 | Strings processing library | Configure CMake</b></summary>
-
-
-**`Status code`** 1
-
-**`stderr`**
-```css
-CMake Error at CMakeLists.txt:24 (add_subdirectory):
-  add_subdirectory given source "validation_tests" which is not an existing
-  directory.
-
-
-
-```
-
-**`stdout`**
-```
--- The CXX compiler identification is GNU 11.3.0
--- Detecting CXX compiler ABI info
--- Detecting CXX compiler ABI info - done
--- Check for working CXX compiler: /usr/bin/c++ - skipped
--- Detecting CXX compile features
--- Detecting CXX compile features - done
--- CMAKE_BUILD_TYPE: Release
--- The C compiler identification is GNU 11.3.0
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: /usr/bin/cc - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Found Python: /opt/hostedtoolcache/Python/3.8.15/x64/bin/python3.8 (found version "3.8.15") found components: Interpreter 
--- Performing Test CMAKE_HAVE_LIBC_PTHREAD
--- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
--- Found Threads: TRUE  
--- Configuring incomplete, errors occurred!
-See also "/tmp/homework_checker/no_strings_attached_592dab5307321edc200a221db799e9f1/build/CMakeFiles/CMakeOutput.log".
 
 ```
 
