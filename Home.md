@@ -44,14 +44,6 @@ commands.sh: line 1: $'ls\r': command not found
 
 **`stderr`**
 ```css
-fatal: not a git repository (or any of the parent directories): .git
-fatal: not a git repository (or any of the parent directories): .git
-CMake Warning at cmake/UpdateSubmodules.cmake:18 (message):
-  Cannot update submodules.  Git command failed with 128
-Call Stack (most recent call first):
-  CMakeLists.txt:11 (include)
-
-
 CMake Error at CMakeLists.txt:24 (add_subdirectory):
   add_subdirectory given source "validation_tests" which is not an existing
   directory.
@@ -69,8 +61,6 @@ CMake Error at CMakeLists.txt:24 (add_subdirectory):
 -- Detecting CXX compile features
 -- Detecting CXX compile features - done
 -- CMAKE_BUILD_TYPE: Release
--- Updating git submodules:
-
 -- The C compiler identification is GNU 11.3.0
 -- Detecting C compiler ABI info
 -- Detecting C compiler ABI info - done
