@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: no-strings-attached
-Commit: f9932c722a5a9ceb72b80a887b5d5ca19b86ec05
+Commit: 4fe72b81463f4f040b5bdcf7dff348ce4f583cc8
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -21,6 +21,10 @@ Commit: f9932c722a5a9ceb72b80a887b5d5ca19b86ec05
 |  |  | Run your tests | ✅ |
 |  |  | Inject and build validation tests | ✅ |
 |  |  | Run your and validation tests | ✅ |
+|  | Strings processing binaries | Configure CMake | ✅ |
+|  |  | Build code | ✅ |
+|  |  | Split string | ✅ |
+|  |  | Trim string | ✅ |
 
 # Encountered errors
 
