@@ -30,6 +30,9 @@ Commit: a87c40d4ee1357124a455a6bad82e0a0e808cd4e
 |  |  | Run your tests | ✅ |
 |  |  | Inject and build validation tests | ✅ |
 |  |  | Run your and validation tests | ✅ |
+|  | Pixelate image | Configure CMake | ✅ |
+|  |  | Build code | ✅ |
+|  |  | Pixelate an image | ✅ |
 
 # Encountered errors
 
