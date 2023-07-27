@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: homework5
-Commit: a87c40d4ee1357124a455a6bad82e0a0e808cd4e
+Commit: a2d23a521377e2487a367895afb07b3c39e1caff
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -30,8 +30,6 @@ Commit: a87c40d4ee1357124a455a6bad82e0a0e808cd4e
 |  |  | Run your tests | ✅ |
 |  |  | Inject and build validation tests | ✅ |
 |  |  | Run your and validation tests | ✅ |
-|  | Pixelate image | Configure CMake | ✅ |
-|  |  | Build code | ✅ |
 |  |  | Pixelate an image | ✅ |
 
 # Encountered errors
