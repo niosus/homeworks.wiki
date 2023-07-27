@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: homework5
-Commit: 611b75db24b005e6557b8d6ab0743dc28baf4d91
+Commit: a87c40d4ee1357124a455a6bad82e0a0e808cd4e
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
