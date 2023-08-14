@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: better-homework-5
-Commit: 36456a07793ec0bdb3246a32eccf13e163bf2c5a
+Commit: 9c189ab8cf7d0f5f6e348855fc00806444f5e50c
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -97,16 +97,16 @@ gmake: *** [Makefile:166: all] Error 2
 -- Build files have been written to: /tmp/homework_checker/tui_pixelator_9fa8931cd79bcc1cd68f99f5c0e7ee8b/build
 [  2%] Built target gtest
 [  9%] Built target screen
-[ 11%] Built target gmock
-[ 13%] Built target gtest_main
+[ 11%] Built target gtest_main
+[ 13%] Built target gmock
 [ 15%] Built target stb_image_data_view
 [ 17%] Built target drawer
 [ 19%] Built target pixelate_image
 [ 21%] Built target use_ftxui
-[ 23%] Built target use_stb_image
-[ 63%] Built target dom
-[ 65%] Built target pixelate
-[ 66%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o
+[ 61%] Built target dom
+[ 63%] Built target use_stb_image
+[ 64%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/drawer_test.cpp.o
+[ 66%] Built target pixelate
 [ 68%] Built target gmock_main
 [ 92%] Built target component
 [ 97%] Built target tui_pixelator_tests
