@@ -25,6 +25,12 @@ Commit: 68cbf0cdd4852fdd48c1c447f4f656d665147054
 |  |  | Build code | ✅ |
 |  |  | Split string | ✅ |
 |  |  | Trim string | ✅ |
+| Homework 5 | Pixelator build | Configure CMake | ✅ |
+|  |  | Build code | ✅ |
+|  |  | Run your tests | ✅ |
+|  |  | Inject and build validation tests | ✅ |
+|  |  | Run your and validation tests | ✅ |
+|  |  | Pixelate an image | ✅ |
 
 # Encountered errors
 
