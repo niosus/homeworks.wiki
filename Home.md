@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: better-homework-5
-Commit: 3b7fde2d4c9e46b7e077afb3c6cdf4111608aee3
+Commit: 68cbf0cdd4852fdd48c1c447f4f656d665147054
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
