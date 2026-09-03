@@ -1,7 +1,7 @@
 ```
 Author: niosus
 Branch: snake-game-project
-Commit: abe351227793d3df84499c8dae825539817c6f2c
+Commit: 77b03841fd1ced7beda72aa27302769acb3f08dd
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -32,13 +32,7 @@ Commit: abe351227793d3df84499c8dae825539817c6f2c
 |  |  | Run your and validation tests | ✅ |
 |  |  | Pixelate an image | ✅ |
 | Homework 6 | Snake build | Configure CMake | ✅ |
-|  |  | Build code | ✅ |
-|  |  | Run your tests | ✅ |
-|  |  | Inject and run core validation tests | ✅ |
-|  |  | Inject and run world validation tests | ✅ |
-|  |  | Inject and run snake validation tests | ✅ |
-|  |  | Inject and run game validation tests | ✅ |
-|  |  | Run headless game simulation | ✅ |
+|  |  | Build code | ❌ |
 
 # Encountered errors
 
@@ -51,6 +45,22 @@ Commit: abe351227793d3df84499c8dae825539817c6f2c
 ```css
 commands.sh: line 1: $'ls\r': command not found
 
+```
+
+
+--------
+
+</details>
+
+
+<details><summary><b>Homework 6 | Snake build | Build code</b></summary>
+
+
+**`Status code`** 42
+
+**`stderr`**
+```css
+Timeout: command 'cmake --build build -j 2' ran longer than 60 seconds
 ```
 
 
